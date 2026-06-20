@@ -1,0 +1,21 @@
+body{
+    margin: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.card{
+    padding: 20px;
+    margin: 0 auto 0 auto;
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    background: #a2d2ff;
+    color: #2b2839;
+    border-bottom: 4px solid #cdb4db;
+}
+.profile_img{
+    width: 150px;
+}
+.profile_text{
+    text-align: center;
+}
